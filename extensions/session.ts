@@ -46,7 +46,7 @@ export function buildSessionPersistenceSentinelMessage(timestamp = Date.now()): 
 }
 
 export function buildWorktreeContextMessage(branch: string, worktreeDir: string): string {
-	return `You are in git worktree \`${worktreeDir}\` on branch \`${branch}\`. Please keep all changes in this worktree.`;
+	return `You are in git worktree \`${worktreeDir}\` on branch \`${branch}\`. The shell already starts in the worktree root, so run commands from there without a \`cd\` prefix. Please keep all changes in this worktree.`;
 }
 
 export async function switchToFreshWorktreeSession(
