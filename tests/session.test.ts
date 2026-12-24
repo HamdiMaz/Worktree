@@ -138,7 +138,7 @@ describe("session helper", () => {
 	it("builds hidden context text", () => {
 		assert.equal(
 			buildWorktreeContextMessage("feature/foo", "/repo/.worktrees/feature-foo"),
-			"You are in git worktree `/repo/.worktrees/feature-foo` on branch `feature/foo`. Please keep all changes in this worktree.",
+			"You are in git worktree `/repo/.worktrees/feature-foo` on branch `feature/foo`. The shell already starts in the worktree root, so run commands from there without a `cd` prefix. Please keep all changes in this worktree.",
 		);
 	});
 
@@ -190,7 +190,7 @@ describe("session helper", () => {
 			{
 				role: "custom",
 				customType: WORKTREE_CUSTOM_TYPE,
-				content: `You are in git worktree \`${worktreeDir}\` on branch \`feature/foo\`. Please keep all changes in this worktree.`,
+				content: `You are in git worktree \`${worktreeDir}\` on branch \`feature/foo\`. The shell already starts in the worktree root, so run commands from there without a \`cd\` prefix. Please keep all changes in this worktree.`,
 				display: false,
 				details: { branch: "feature/foo", worktreeDir },
 				timestamp: reopened.buildSessionContext().messages[0]?.timestamp,
@@ -250,7 +250,7 @@ describe("session helper", () => {
 			{
 				role: "custom",
 				customType: WORKTREE_CUSTOM_TYPE,
-				content: `You are in git worktree \`${worktreeDir}\` on branch \`feature/foo\`. Please keep all changes in this worktree.`,
+				content: `You are in git worktree \`${worktreeDir}\` on branch \`feature/foo\`. The shell already starts in the worktree root, so run commands from there without a \`cd\` prefix. Please keep all changes in this worktree.`,
 				display: false,
 				details: { branch: "feature/foo", worktreeDir },
 				timestamp: reopened.buildSessionContext().messages[0]?.timestamp,

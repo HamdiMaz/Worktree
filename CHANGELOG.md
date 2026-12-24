@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- The worktree context message now tells the agent that shell commands start in the worktree root, so bash calls do not need a `cd` prefix.
+
 ## v0.2.0
 
 - `/worktree` now works without a name: it generates a random 5-character lowercase alphanumeric name and retries until the name is unused by both branches and worktree folders.

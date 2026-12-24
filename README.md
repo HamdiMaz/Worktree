@@ -29,7 +29,7 @@ The command takes care of the repetitive setup:
 - creates or reuses the matching worktree
 - adds `.worktrees` to an existing `.gitignore` when needed
 - copies safe project `.pi` resources into the worktree when the worktree lacks `.pi`
-- opens a fresh Pi session rooted in the worktree
+- opens a fresh Pi session rooted in the worktree, with shell commands starting from the worktree root
 - works from both brand-new and already-persisted Pi sessions
 
 You stay inside Pi. The extension handles the ceremony.
